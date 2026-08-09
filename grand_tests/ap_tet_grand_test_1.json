@@ -1,0 +1,31 @@
+{
+  "test_id": "ap_tet_grand_test_1",
+  "category": "AP TET",
+  "test_name": "AP TET Paper-1 Grand Test 1",
+  "total_questions": 150,
+  "total_time_mins": 150,
+  "language": "Telugu",
+  "sections": [
+    {
+      "name": "Psychology",
+      "questions": [
+        {
+          "id": 1,
+          "text": "వికాసం అనగా ఏమిటి?",
+          "options": [
+            "శారీరక పెరుగుదల",
+            "శారీరక, మానసిక, ఉద్వేగ మార్పులు",
+            "బరువు పెరగడం",
+            "వయసు పెరగడం"
+          ],
+          "correct_answer_index": 1,
+          "explanation": "వికాసం అనగా మనిషిలో జరిగే శారీరక, మానసిక, ఉద్వేగ మరియు సామాజిక మార్పులు."
+        }
+      ]
+    },
+    {
+      "name": "Telugu",
+      "questions": []
+    }
+  ]
+}
